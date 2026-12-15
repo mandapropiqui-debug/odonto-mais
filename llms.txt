@@ -13,10 +13,10 @@ Atualizado em: 15/12/2026
 - Horário: segunda a sexta 8h30 às 12h30 e 14h30 às 18h30; sábado 8h30 às 12h30; domingo fechado
 
 ## Seções do site
-- [Tratamentos](https://odontomaisqn.com.br/#trat): implantes dentários e protocolo, facetas em resina, próteses dentárias, restaurações, ortodontia, odontopediatria (atendimento infantil), botox e harmonização facial
+- [Tratamentos](https://odontomaisqn.com.br/#trat): implantes dentários e protocolo, facetas em resina, próteses dentárias, restaurações, extrações dentárias (incluindo terceiros molares, os sisos), ortodontia, odontopediatria (atendimento infantil), botox e harmonização facial
 - [Antes e depois](https://odontomaisqn.com.br/#casos): atendimento infantil, pós tratamento ortodôntico, gengivoplastia com acréscimo de resina e troca de prótese total
 - [2 anos de clínica](https://odontomaisqn.com.br/#fest): fotos da comemoração de 2 anos
-- [Equipe](https://odontomaisqn.com.br/#eq): Dr. Marcos Vinicyus (implantodontia e cirurgias complexas), Dra. Dryza Passos (clínica geral e harmonização facial), Dra. Iara Torres (clínica geral e dentística), Dra. Bárbara Passarelli (clínica geral, ortodontia e atendimento infantil), Dra. Mércia Vieira (endodontia, tratamento de canal)
+- [Equipe](https://odontomaisqn.com.br/#eq): Dr. Marcos Vinicyus (implantodontia e cirurgias complexas), Dra. Dryza Passos (clínica geral e harmonização facial), Dra. Iara Torres (clínica geral e dentística, com foco em estética dental e facetas de resina), Dra. Bárbara Passarelli (clínica geral, ortodontia e atendimento infantil), Dra. Mércia Vieira (endodontia, tratamento de canal)
 - [Agendamento](https://odontomaisqn.com.br/#tri): três perguntas e a mensagem sai pronta para o WhatsApp
 - [Onde fica](https://odontomaisqn.com.br/#onde): endereço, rota e horários
 - [Perguntas rápidas](https://odontomaisqn.com.br/#faq)
